@@ -1,0 +1,30 @@
+.bgimg{
+    margin:0;
+    height:100vh;
+    background-image: url("bgcolor.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    background-attachment: fixed;
+}
+.container{
+    text-align:center;
+    margin-top:100px;
+    background-attachment: fixed;
+}
+button{
+    margin: 10px;
+    color:white;
+    border-radius: 10px;
+    background-color:aqua;
+}
+.resume_builder{
+    color:rgb(231, 170, 14);
+    text-shadow:2px 2px 5px palevioletred;
+    font-size:large;
+    font-weight: bold;
+
+
+}

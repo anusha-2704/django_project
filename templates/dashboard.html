@@ -1,0 +1,19 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'style.css' %}">
+<h1>Welcome {{ request.user.username }}</h1>
+
+<center><a href="/create/"><button>Create Resume</button></a></center>
+<a href="/logout/"><button>Logout</button></a>
+
+<h2>Your Resumes</h2>
+
+{% for resume in resumes %}
+    <p>
+        {{ resume.name }}
+        <a href="/resume/{{ resume.id }}/">View</a>
+        <a href="/edit/{{ resume.id }}/">Edit</a>
+        <a href="/delete/{{ resume.id }}/">Delete</a>
+    </p>
+{% empty %}
+    <p>No resumes yet</p>
+{% endfor %}

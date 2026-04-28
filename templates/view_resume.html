@@ -1,0 +1,15 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'style.css' %}">
+<h1>{{ resume.name }}</h1>
+
+<p><strong>Email:</strong> {{ resume.email }}</p>
+<p><strong>Phone:</strong> {{ resume.phone }}</p>
+
+<h3>Summary</h3>
+<p>{{ resume.summary }}</p>
+<h3>education</h3>
+<p>{{ resume.education}}</p>
+<h3>skills</h3>
+<p>{{ resume.skills }}</p>
+<h3>projects</h3>
+<p>{{ resume.projects }}</p>
